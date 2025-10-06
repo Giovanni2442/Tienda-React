@@ -1,0 +1,134 @@
+.Cnt-Cards-void{
+  border : 1px solid rgb(0 0 0 / 25%);    
+  border-radius : 5px;                        /*Borde redondeado*/
+  margin  : 10px;                             
+  display : flex;
+  justify-content : center;
+  align-items: center;
+  font: small-caption;
+  font-size: x-large;        
+  color: #000000a3;
+  height : 5rem;
+  font-style : italic;
+  text-align : center
+}
+
+.Cnt-Cards-clr{
+  padding: 0px;
+  /* border: 2px solid black;   */
+  margin: 10px;
+  max-height: 31.5rem;                          /*Altura maxima del componente*/
+  overflow-y : auto;                            /*Al desbordarse, se agrega el scrool en el eje 'y'*/
+}
+
+  .Card-Clr{
+    border : 2px solid rgba(0, 0, 0, 0.141); 
+    border-radius: 10px;  
+    padding : 15px;
+    /* padding-top : 25px; */
+    margin: 5px;
+    position : relative;
+    display: flex;
+    flex-direction: row
+  }
+    #Cnt-add-img{
+      width : 35%;
+      /* border : 2px solid red; */
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    #Cnt-add-img button{
+      margin-top: 10px;
+      background-color: rgb(255, 255, 255);      
+    }
+
+    #Cnt-add-img button:hover{
+      background-color: rgba(170, 224, 220, 0.538);
+    }
+
+      #tittle-clr{        
+        border-bottom: 1px solid #31313148;      
+      }
+
+      #tittle-clr h2{
+        font: small-caption;
+        font-family: Arial, Helvetica, sans-serif;
+        font-style: italic;
+        font-size: x-large;        
+        color: #000000a3;                
+      }
+
+  /* CAJA PARA ARRASTAR IMAGENES  */
+  .Cnt-box-addFiles{
+    border-left : 1px solid rgba(0, 0, 0, 0.274);
+    padding : 10px;
+    display : flex;
+    flex-direction : column;
+    height: 13rem;
+    width: 65%;
+    overflow : auto
+  }
+    .box-upload-files{
+      border : 2px dotted black;
+      width : 100%;
+      height : 100%;
+      display : flex;
+      justify-content : center;
+      align-items : center;
+      flex-direction: column;
+    }
+
+      #Cnt-img-upload-file{
+        width : 20%;
+        height : 35%;    
+      }
+
+      #Cnt-img-upload-file img{
+        width : 100%;
+        height : 100%;
+      }
+
+  /* PREVIEW DE IMAGENES */
+  .Cnt-img-preview{
+    display : flex;
+    border-radius: 10px;
+    border : 2px solid rgba(0, 0, 0, 0.141); 
+    padding: 5px;                 
+    flex-direction : row;
+    align-items : flex-end;
+    margin: 10px;
+    position : relative;
+  }
+
+    #id-img{
+      /* border : 2px solid gray; */
+      position : absolute;
+      padding : 2px;
+      margin: 3px;
+      top: -20px;
+      left: -17px;      
+      background-color: #ffffff;
+    }
+
+    .Cnt-inf-img{
+      /* border : 2px solid green; */
+      display: flex;
+      padding: 0px;
+      width: 100%;
+      flex-direction: row;
+      justify-content: space-evenly;
+    }
+
+      .img-clr{
+        /* border: 2px solid violet; */
+        width: 25%;
+        height: 5rem;
+        padding: 0px;
+      }
+
+      .img-clr img{
+        width: 100%;
+        height: 100%;
+      }

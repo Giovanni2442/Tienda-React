@@ -1,0 +1,19 @@
+.Cnt-SubCat-Prdct{
+  /* border: 2px solid red; */
+  padding: 0px;
+}
+
+  .Cnt-SubCat-Prdct > div{
+    border : 2px solid rgba(0, 0, 0, 0.141); ;
+    border-radius: 5px;
+    padding: 10px;
+    margin-bottom: 10px;
+  }
+
+  .Cnt-Slct-SubCat{}
+
+  .Cnt-Slct-Sex{}
+
+
+
+  

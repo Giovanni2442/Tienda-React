@@ -1,0 +1,8 @@
+/* MEDIAQUERYS PARA HACER RESPONSIVO EL MODAL
+VIEW DE LOS PRODUCTOS AGREGADOS */
+
+@media(max-width: 715px){
+  #Cnt-glry-imgs{
+    display: none;
+  }
+}

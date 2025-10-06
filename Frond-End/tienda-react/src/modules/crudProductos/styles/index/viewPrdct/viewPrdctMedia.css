@@ -1,0 +1,20 @@
+@media (max-width : 800px){
+  .Cnt-view{
+    flex-direction: column;
+    position: relative;
+  }
+
+  .Cnt-imgsPrdct{
+    margin-top: 7rem;
+  }
+
+    #Cnt-glry-imgs{
+      display: none;
+    }
+
+  .Cnt-Tittle-Prdct{
+    position: absolute;
+    top: 0;
+  }
+
+}

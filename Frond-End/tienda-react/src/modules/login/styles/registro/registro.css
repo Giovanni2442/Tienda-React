@@ -1,0 +1,75 @@
+.Cnt-frm-Usser{
+  height: 100vh;              /*VIEWPORT HEIGTH : CONSIDERA EL TAMAÑO DE LA PANTALLA 'VISIBLE' */  
+  display: flex;
+  background-image: url(src/modules/login/assets/fondoPantalla.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  position: relative;
+}
+  .Cnt-frm{
+    border: 2px solid #fbfbfb57;;
+    background-color: rgb(57 57 57 / 32%);;
+    border-radius: 10px;
+    width: 40rem;
+    /* height: 100%; */
+    position: absolute;
+    /* top: 10rem; */
+    padding: 20px;
+  }
+
+    .Cnt-frm h2{
+      text-align: center;
+      color: #fbfbfbfa;
+    }
+
+    .frmUsser{
+      /* border: 2px solid black; */
+      padding: 10px;      
+    }
+
+      .Cnt-inpts{      
+        overflow-y: auto;
+        max-height: 30rem;
+      }
+
+      .Cnt-inpts > div{
+        margin: 10px;
+      }
+
+      .Cnt-rol{
+        border: 2px solid rgba(212, 212, 212, 0.25);;        
+        border-radius: 5px;
+        margin: 10px;
+        padding: 10px;
+        font: small-caption;
+        font-size: 20px;
+        color: #e1e1e1cf;
+      }
+
+      .Cnt-rol select{
+        border-radius: 5px;
+        width: 100%;
+        border: 1px solid rgb(129, 200, 248);
+        transition: all 0.3s ease;
+      }
+
+      .Cnt-btn-submit{
+        border-top: 2px solid #dbdada8a;
+        margin: 5px;
+        padding: 15px;
+        display: flex;
+        align-items: center;
+        justify-content : space-around;
+      }
+
+      .Cnt-btn-submit button{
+        width: 35%;
+      }
+
+      .Cnt-btn-submit span{
+        color: white;
+      }

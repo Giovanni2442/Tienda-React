@@ -1,0 +1,50 @@
+.Cnt-Slider-main{
+  width: 100%;
+  height: 25rem;
+  margin: 10px;
+  border-radius: 10px;
+}
+
+  .Cnt-Slider{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+  }
+
+    .Cnt-imgs{
+      width: 100%;
+      height: 100%;
+      border-radius: 10px;
+      /* border: 1px solid rgba(105, 102, 102, 0.72); */
+      box-shadow: 2px 3px 9px 4px rgb(0 0 0 / 44%);
+      white-space: nowrap;
+      overflow: hidden;
+    }
+
+    .Cnt-imgs img{
+      pointer-events: none;
+      object-fit: cover;
+    }
+
+.btnCarru{
+  cursor: pointer;
+  position: absolute;
+  /* height: 30px; */
+  /* width: 30px; */
+  font-size: 50px;
+  color: #fbfbfb;
+  text-shadow:  1px 5px 3px rgb(0 0 0 / 72%);
+  text-decoration: dotted;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: all 0.3s ease-in-out; /* <- esta línea es clave */
+}
+  .btnCarru:hover{
+    color: rgb(211, 213, 213);
+    transform: scale(1.1);
+    transition: all 0.3s ease;
+  }

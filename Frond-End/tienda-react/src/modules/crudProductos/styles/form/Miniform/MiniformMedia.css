@@ -1,0 +1,16 @@
+@media (max-width: 911px) {
+  .Cnt-mini-form{
+    display: flex;
+    flex-direction : column;
+  }
+
+    #Cnt-frm{
+      width: 100%;
+    }
+
+
+  .Cnt-table-tallas{
+    width: 100%;
+  }
+}
+

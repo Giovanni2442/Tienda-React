@@ -1,0 +1,172 @@
+/* --- estilos formulario productos --- */
+
+  /* --- DECLARACIÓN DE VARIABLES CSS ---  */
+:root{
+  --ColorBorder : 1px solid rgba(0, 0, 0, 0.141); 
+}
+
+.tittle-form{
+  font-family: sans-serif;
+  font-size: xx-large;  
+  margin-bottom: 5px;
+  /* border-bottom: 2px solid black; */
+}
+
+.Cnt-frm-prdct{  
+  /* padding: .5rem; */
+  /* margin: 5px; */
+}
+
+  .frmPrdct{
+    /* border: 2px solid rgb(98, 98, 98);     */
+  }
+    
+  /* CONTENEDOR PRINCIPAL DEL FORMULARIO */
+  .Cnt-frm-prdct > div{
+    /* border: 2px solid gray; */   
+    /* display: flex; */
+    /* flex-direction: column; */
+  }
+
+  .Cnt-frm-prdct h3{
+    font: small-caption;
+    font-size: xx-large;        
+    color: #000000a3;  
+  }
+  
+    /* CONTENEDOR PARA LOS INPUTS PRINCIPALES */
+    .Cnt-main-inptPrdcts{
+      /* border: 2px solid red; */
+      padding: 10px;
+      margin-bottom: 25px;
+      
+    } 
+
+    .Cnt-main-inptPrdcts div{
+      margin-bottom: 5px;
+      border: none;
+    }
+
+    .Cnt-main-inptPrdcts input{ }
+
+    .Cnt-main-inptPrdcts label{
+      color: rgba(62, 62, 62, 0.636);
+      font-style: italic;
+      border: none;
+    }
+
+    /* CONTENEDOR SWITCH STATUS */
+    .form-switch .form-check-input {
+      width: 5rem;
+      height: 2rem;
+
+    }
+    
+  /* CONTENEDOR COLORES */
+  .Cnt-clrs-prdct{
+    border-top: var(--ColorBorder);
+    /* border-radius: 10px; */
+    padding: 10px;
+    margin-bottom: 25px;
+  }
+
+    .Cnt-Select-clr{
+      padding: 10px;
+      margin: 10px;
+    }
+      
+      .Cnt-btn-DropDown{
+        width: 35%; 
+        border: none;       
+      }
+
+      .btn-DropDown{
+        color: black;
+        border: 1px solid rgb(129, 200, 248); 
+        transition: all 0.3s ease;
+        background-color: rgb(255, 255, 255);
+      }
+
+      .btn-DropDown:hover{        
+        background-color: rgba(170, 224, 220, 0.538);
+        color: black;
+        transition: all 0.3s ease;
+      }
+
+  /* CONTENEDOR CARACTERISTICAS */
+  .Cnt-Caract-prdct{
+    border-top: var(--ColorBorder);
+    padding: 10px;
+    
+  }
+
+    .frmCarac{
+      /* border: 2px solid black; */
+      /* margin: 5px; */
+      /* padding: 10px;       */
+    }
+
+    .frmCarac > div{
+      border-bottom: var(--ColorBorder);
+      /* border-radius: 5px; */
+      /* display : flex; */
+      /* flex-direction : column; */
+      margin : 10px;
+      padding: 10px;
+    }
+
+    .frmCarac p{
+      font: small-caption;      
+      font-size: 20px;
+      color: #000000cf;  
+    }
+
+    .frmCarac select{
+      border-radius: 5px;
+      width: 100%;
+      border: 1px solid rgb(129, 200, 248);
+      transition: all 0.3s ease;
+    }
+
+    .frmCarac select:hover{
+      background-color: aliceblue;
+      border: 1px solid rgb(129, 200, 248);
+      transition: all 0.3s ease;
+    }
+
+      #frmInpts{
+        display: flex;
+        flex-direction: column;
+        margin: 5px;
+      }
+
+      #frmInpts > div{
+        margin-top: 5px;
+      }
+
+
+  /* BOTON DE ENVIO */
+  .Cnt-btn-send-frm{
+    margin-top: 5px ;
+    padding: 10px;
+    display: flex;
+    justify-content: flex-end;
+    border-top : var(--ColorBorder)
+  }
+  
+  .Cnt-btn-send-frm button{
+    background-color: rgb(42, 91, 134);
+    width: 30%;
+    transition: all 0.3s ease;
+  }
+
+  .Cnt-btn-send-frm button:hover{
+    background-color: rgba(79, 139, 191, 0.903);
+    transform: scale(0.97);
+    transition: all 0.3s ease;
+  }
+
+
+
+
+

@@ -1,0 +1,13 @@
+.cnt-inpt{}
+
+  .Cnt-elemnts{
+    border: 2px solid black;
+    padding: 10px;
+    display: flex;
+    flex-direction: row;  
+  }
+
+  .Cnt-sliderBar{
+    border: 2px solid rgb(153, 51, 51);
+    padding: 10px;
+  }

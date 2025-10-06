@@ -1,0 +1,99 @@
+.Cnt-mini-form{  
+  display : flex;
+  flex-direction: row;
+}
+
+  #Cnt-frm{
+    width : 35%;
+    border-right: 1px solid rgba(0, 0, 0, 0.141);
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  #Cnt-frm > h2{
+    height: 35px;
+    font: small-caption;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: italic;
+    font-size: x-large;        
+    color: #000000a3; 
+    border-bottom: 1px solid #31313148;
+  }
+
+  #Cnt-frm > div{
+    /* margin-bottom: 10px; */
+  }
+
+  #Cnt-frm input{
+    border : 1px solid rgba(0, 0, 0, 0.141);
+    margin-bottom: 5px;
+  }
+
+  #Cnt-frm label{
+    color: rgba(62, 62, 62, 0.636);
+    font-style: italic;
+    border: none;
+  }
+
+  #Cnt-frm button{
+    margin-top: 10px;
+    background-color: rgb(255, 255, 255);  
+  }
+
+  #Cnt-frm button:hover{
+    background-color: rgba(170, 224, 220, 0.538);
+  }
+
+  /* TABLA DE TALLAS */
+  .Cnt-table-tallas{
+    width : 65%;
+    height: auto;
+    margin-left: 5px;
+    max-height: 13rem;
+    overflow-y: auto; 
+  }
+
+  .table-tallas{
+    /* border: none; */
+    border-left:  1px solid rgba(0, 0, 0, 0.141);
+    padding: 10px;
+    width: 100%;
+    
+  }
+
+  .table-tallas thead{
+    border-bottom: 1px solid rgba(0, 0, 0, 0.141);
+    position: sticky;
+    background-color: #c7c7c7;
+    z-index: 2;
+    top: 0;
+  }
+
+  .table-tallas tr{
+    border-bottom: 1px solid rgba(0, 0, 0, 0.141);
+    
+  }
+
+  .table-tallas th{
+    padding: 10px;
+    text-align: center;
+    background: #8d8d8d45;
+    
+  }
+
+  .table-tallas td{
+    padding: 10px;
+    text-align: center;
+  }
+
+  .table-tallas tbody{
+    /* height: 3rem; */
+    max-height: 13rem;
+    overflow-y: auto; 
+  }
+
+  
+
+
+

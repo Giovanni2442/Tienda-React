@@ -1,0 +1,29 @@
+@media (max-width: 911px) {
+  /* CONTENIDO BOTTON */
+  .Card-Clr {
+    flex-direction: column;    
+  }
+
+    #Cnt-add-img{
+      width: 100%;  
+      position: relative;    
+    }
+
+    #Cnt-add-img button{
+      position: absolute;
+      right: 10px;
+      bottom: -16rem;      
+    }
+
+  /* CONTENIDO ARRASTRAR Y SOLTAR */
+
+  .Cnt-box-addFiles{
+    border-left: none;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.274);
+    width: 100%;
+    margin-bottom: 3rem;
+  }
+    #Cnt-img-upload-file{
+      width: 15%;
+    }
+}
